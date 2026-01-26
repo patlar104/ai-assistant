@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "AI Assistant",
+    "slug": "ai-assistant",
+    "version": "0.0.1",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      ["expo-router", { "origin": false }],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow AI Assistant to access your microphone.",
+          "cameraPermission": "Allow AI Assistant to access your camera."
+        }
+      ]
+    ]
+  }
+}
