@@ -1,0 +1,67 @@
+{
+    "mcpServers": {
+        "git": {
+            "command": "node",
+            "args": [
+                "servers/git-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "DEBUG": "mcp:*"
+            },
+            "description": "Git version control operations for monorepo management"
+        },
+        "filesystem": {
+            "command": "node",
+            "args": [
+                "servers/fs-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "description": "Filesystem operations for project structure analysis"
+        },
+        "turborepo": {
+            "command": "node",
+            "args": [
+                "servers/turbo-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "description": "Turborepo build pipeline and dependency analysis"
+        },
+        "firebase": {
+            "command": "node",
+            "args": [
+                "servers/firebase-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "FIREBASE_PROJECT_ID": "${env:FIREBASE_PROJECT_ID}",
+                "FIREBASE_API_KEY": "${env:FIREBASE_API_KEY}"
+            },
+            "description": "Firebase authentication and Firestore schema management"
+        },
+        "pnpm": {
+            "command": "node",
+            "args": [
+                "servers/pnpm-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "description": "pnpm workspace dependency management"
+        },
+        "testing": {
+            "command": "node",
+            "args": [
+                "servers/testing-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "description": "Jest test runner and validation"
+        },
+        "documentation": {
+            "command": "node",
+            "args": [
+                "servers/docs-mcp.js"
+            ],
+            "cwd": "${workspaceFolder}",
+            "description": "Project documentation and conventions lookup"
+        }
+    }
+}
