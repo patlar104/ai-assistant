@@ -15,11 +15,11 @@
   "devDependencies": {
     "@babel/preset-env": "^7.25.0",
     "@turbo/gen": "^2.3.3",
-    "@typescript-eslint/eslint-plugin": "^8.19.1",
-    "@typescript-eslint/parser": "^8.19.1",
-    "eslint": "^9.18.0",
+    "@typescript-eslint/eslint-plugin": "^8.58.2",
+    "@typescript-eslint/parser": "^8.58.2",
+    "eslint": "^9.39.4",
     "eslint-config-prettier": "^9.1.0",
-    "prettier": "^3.4.2",
+    "prettier": "^3.8.2",
     "turbo": "^2.3.3",
     "typescript": "^5.7.2"
   },
